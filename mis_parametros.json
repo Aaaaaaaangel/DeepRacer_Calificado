@@ -1,0 +1,24 @@
+{
+  "codigo": "20223499",
+  "puntos": [
+    [
+      0.9,
+      0.3
+    ],
+    [
+      0.7,
+      -1.0
+    ],
+    [
+      -0.6,
+      0.9
+    ]
+  ],
+  "v_max": 0.3,
+  "tolerancia": 0.1,
+  "distancia_freno": 0.4,
+  "pausa": 3,
+  "semilla_entrenamiento": 446,
+  "semilla_prueba": 605,
+  "firma": "f5757695"
+}
